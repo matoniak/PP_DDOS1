@@ -1,0 +1,28 @@
+ddos-classification-project/
+│
+├── data/                   # Miejsce na dane (NIE WRZUCAMY TU DUŻYCH PLIKÓW CSV!)
+│   ├── raw/                # Surowe dane (dodane do .gitignore)
+│   └── processed/          # Dane po czyszczeniu/skalowaniu (ew. próbki)
+│
+├── notebooks/              # Notatniki Jupyter (brudnopis badawczy)
+│   ├── 01_EDA_analiza.ipynb            # Analiza danych, wykresy (Osoba 2)
+│   ├── 02_Preprocessing_testy.ipynb    # Testowanie czyszczenia (Osoba 1)
+│   └── 03_Modele_prototypy.ipynb       # Wstępne trenowanie
+│
+├── src/                    # Kod źródłowy (czysty kod Python)
+│   ├── __init__.py
+│   ├── data_loader.py      # Funkcje do wczytywania danych
+│   ├── preprocessing.py    # Funkcje czyszczące i skalujące
+│   ├── models.py           # Definicje Random Forest i Sieci Neuronowej
+│   └── visualization.py    # Funkcje generujące wykresy
+│
+├── models/                 # Zapisane wytrenowane modele (pliki .pkl, .h5)
+│
+├── images/                 # Wygenerowane wykresy (do raportu/README)
+│   ├── confusion_matrix.png
+│   └── class_distribution.png
+│
+├── main.py                 # Główny skrypt uruchamiający cały proces
+├── requirements.txt        # Lista wymaganych bibliotek
+├── .gitignore              # Lista plików ignorowanych przez Gita
+└── README.md               # Główna dokumentacja projektu
